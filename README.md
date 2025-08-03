@@ -79,9 +79,7 @@ This project was created to explore Discord bot development using the `discord.p
     ```python
     botto.run("your_token_here")
     ```
-
-4. Create a folder named `Cogs` and add your command modules  
-5. Run the bot:
+4. Run the bot:
 
     ```bash
     python dbot.py
